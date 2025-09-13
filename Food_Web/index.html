@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodie - Delicious Food Delivery</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Floating Background Shapes -->
+  <div class="floating-bg-shapes">
+    <div class="bg-shape"></div>
+    <div class="bg-shape"></div>
+    <div class="bg-shape"></div>
+    <div class="bg-shape"></div>
+    <div class="bg-shape"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <i class="fas fa-utensils"></i>
+      <span>Foodie</span>
+    </div>
+    <ul class="nav-links" id="nav-menu">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#popular">Popular</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#signup">Sign Up</a></li>
+    </ul>
+    <div class="nav-icons">
+      <span class="cart-icon-container" id="cart-toggle">
+        <i class="fas fa-shopping-cart" id="cart-icon"></i>
+        <div class="cart-badge" id="cart-badge">0</div>
+      </span>
+      <div id="menu-toggle" class="mobile-menu-toggle">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge" data-aos="fade-down">
+          <i class="fas fa-star"></i>
+          <span>Best Food Experience</span>
+        </div>
+        
+        <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">
+          Variety Of <br>
+          <span class="highlight">Delicious Food!</span>
+        </h1>
+        
+        <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="400">
+          Discover amazing dishes crafted with love and served with passion.<br>
+          From comfort classics to gourmet creations - we've got it all!
+        </p>
+
+        <div class="hero-buttons" data-aos="fade-up" data-aos-delay="600">
+          <button class="btn-primary" onclick="scrollToSection('menu')">
+            <i class="fas fa-utensils"></i>
+            <span>Explore Menu</span>
+          </button>
+          <button class="btn-secondary" onclick="scrollToSection('popular')">
+            <i class="fas fa-play"></i>
+            <span>See Popular</span>
+          </button>
+        </div>
+
+        <div class="hero-stats" data-aos="fade-up" data-aos-delay="800">
+          <div class="stat-item">
+            <span class="stat-number">500+</span>
+            <span class="stat-label">Happy Customers</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">4.9</span>
+            <span class="stat-label">Average Rating</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">25</span>
+            <span class="stat-label">Minutes Delivery</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-icons" data-aos="fade-left" data-aos-delay="400">
+        <div class="icon-circle active">
+          <i class="fas fa-hamburger"></i>
+        </div>
+        <div class="icon-circle">
+          <i class="fas fa-pizza-slice"></i>
+        </div>
+        <div class="icon-circle">
+          <i class="fas fa-ice-cream"></i>
+        </div>
+        <div class="icon-circle">
+          <i class="fas fa-fish"></i>
+        </div>
+        <div class="icon-circle">
+          <i class="fas fa-apple-alt"></i>
+        </div>
+        <div class="icon-circle">
+          <i class="fas fa-cookie"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Meals Section -->
+  <section class="section-2" id="popular">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">Popular Meals</h2>
+        <p class="section-subtitle">Most loved dishes by our customers</p>
+      </div>
+
+      <div class="floating-elements">
+        <div class="floating-food-icon">🍔</div>
+        <div class="floating-food-icon">🍕</div>
+        <div class="floating-food-icon">🍰</div>
+        <div class="floating-food-icon">🦞</div>
+      </div>
+      
+      <div class="cards-container">
+        <!-- Card 1: Fish -->
+        <div class="card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="card-image-wrapper">
+            <img src="images/GrillFish.jpg" alt="Grilled Fish" class="card-img" 
+                 onerror="this.src='https://via.placeholder.com/300x200/ff6b35/white?text=Grilled+Fish'">
+            <div class="card-overlay">
+              <div class="overlay-content">
+                <i class="fas fa-heart favorite-btn"></i>
+                <div class="quick-view">
+                  <i class="fas fa-eye"></i>
+                  <span>Quick View</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-content">
+            <div class="card-badges">
+              <span class="badge popular">Popular</span>
+              <span class="badge healthy">Healthy</span>
+            </div>
+            <div class="card-rating">
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <span class="rating-text">4.8 (124 reviews)</span>
+            </div>
+            <h3 class="card-name">Grilled Salmon</h3>
+            <p class="card-desc">Fresh Atlantic salmon with herbs and lemon butter sauce</p>
+            <div class="card-footer">
+              <div class="price-section">
+                <span class="card-price">$18.99</span>
+                <span class="old-price">$22.99</span>
+              </div>
+              <button class="card-btn add-to-cart-btn" onclick="addToCart(1, 'Grilled Salmon', 18.99)">
+                <i class="fas fa-cart-plus"></i>
+                <span>Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Cake -->
+        <div class="card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="card-image-wrapper">
+            <img src="images/choco.jpg" alt="Chocolate Cake" class="card-img"
+                 onerror="this.src='https://via.placeholder.com/300x200/ff6b35/white?text=Chocolate+Cake'">
+            <div class="card-overlay">
+              <div class="overlay-content">
+                <i class="fas fa-heart favorite-btn"></i>
+                <div class="quick-view">
+                  <i class="fas fa-eye"></i>
+                  <span>Quick View</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-content">
+            <div class="card-badges">
+              <span class="badge bestseller">Bestseller</span>
+              <span class="badge sweet">Sweet</span>
+            </div>
+            <div class="card-rating">
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <span class="rating-text">4.9 (89 reviews)</span>
+            </div>
+            <h3 class="card-name">Chocolate Delight</h3>
+            <p class="card-desc">Rich chocolate cake with berry topping and cream</p>
+            <div class="card-footer">
+              <div class="price-section">
+                <span class="card-price">$12.99</span>
+              </div>
+              <button class="card-btn add-to-cart-btn" onclick="addToCart(2, 'Chocolate Delight', 12.99)">
+                <i class="fas fa-cart-plus"></i>
+                <span>Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Lobster -->
+        <div class="card" data-aos="zoom-in" data-aos-delay="300">
+          <div class="card-image-wrapper">
+            <img src="images/LobsterRoll.jpg" alt="Lobster Roll" class="card-img"
+                 onerror="this.src='https://via.placeholder.com/300x200/ff6b35/white?text=Lobster+Roll'">
+            <div class="card-overlay">
+              <div class="overlay-content">
+                <i class="fas fa-heart favorite-btn"></i>
+                <div class="quick-view">
+                  <i class="fas fa-eye"></i>
+                  <span>Quick View</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-content">
+            <div class="card-badges">
+              <span class="badge premium">Premium</span>
+              <span class="badge seafood">Seafood</span>
+            </div>
+            <div class="card-rating">
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+              </div>
+              <span class="rating-text">4.7 (156 reviews)</span>
+            </div>
+            <h3 class="card-name">Lobster Supreme</h3>
+            <p class="card-desc">Maine lobster with garlic butter and fresh herbs</p>
+            <div class="card-footer">
+              <div class="price-section">
+                <span class="card-price">$24.99</span>
+                <span class="old-price">$29.99</span>
+              </div>
+              <button class="card-btn add-to-cart-btn" onclick="addToCart(3, 'Lobster Supreme', 24.99)">
+                <i class="fas fa-cart-plus"></i>
+                <span>Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="section-3" id="menu">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">Our Delicious Menu</h2>
+        <p class="section-subtitle">Carefully crafted dishes made with finest ingredients</p>
+      </div>
+
+      <div class="floating-elements">
+        <div class="floating-food-icon">🍜</div>
+        <div class="floating-food-icon">🍣</div>
+        <div class="floating-food-icon">🥘</div>
+        <div class="floating-food-icon">🧁</div>
+      </div>
+
+      <!-- Search and Filters -->
+      <div class="menu-controls" data-aos="fade-up" data-aos-delay="200">
+        <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input type="text" placeholder="Search dishes..." id="menu-search">
+          <div class="search-suggestions" id="search-suggestions"></div>
+        </div>
+        <div class="filter-tabs">
+          <button class="filter-tab active" data-filter="all">
+            <i class="fas fa-utensils"></i>
+            <span>All</span>
+          </button>
+          <button class="filter-tab" data-filter="burger">
+            <i class="fas fa-hamburger"></i>
+            <span>Burgers</span>
+          </button>
+          <button class="filter-tab" data-filter="dessert">
+            <i class="fas fa-ice-cream"></i>
+            <span>Desserts</span>
+          </button>
+          <button class="filter-tab" data-filter="shake">
+            <i class="fas fa-glass-whiskey"></i>
+            <span>Shakes</span>
+          </button>
+          <button class="filter-tab" data-filter="pasta">
+            <i class="fas fa-pizza-slice"></i>
+            <span>Pasta</span>
+          </button>
+          <button class="filter-tab" data-filter="sushi">
+            <i class="fas fa-fish"></i>
+            <span>Sushi</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Menu Grid with ALL 14 Items -->
+      <div class="menu-grid">
+        <!-- Item 1: Classic Burger -->
+        <div class="menu-item" data-category="burger" data-aos="fade-up" data-aos-delay="100">
+          <div class="menu-item-image">
+            <img src="images/burger.jpg" alt="Classic Burger" 
+                 onerror="this.src='https://via.placeholder.com/400x250/667eea/white?text=Classic+Burger'">
+            <div class="menu-item-overlay">
+              <div class="overlay-actions">
+                <button class="action-btn favorite"><i class="fas fa-heart"></i></button>
+                <button class="action-btn quick-view"><i class="fas fa-eye"></i></button>
+                <button class="action-btn share"><i class="fas fa-share-alt"></i></button>
+              </div>
+            </div>
+            <div class="item-badges">
+              <span class="badge popular">Popular</span>
+            </div>
+          </div>
+          <div class="menu-item-content">
+            <div class="item-header">
+              <h3 class="menu-item-name">Classic Burger</h3>
+              <div class="item-rating">
+                <div class="stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <span class="rating-number">4.8</span>
+              </div>
+            </div>
+            <p class="menu-item-desc">Juicy beef patty with cheese, lettuce, tomato and special sauce</p>
+            <div class="item-details">
+              <span class="prep-time"><i class="fas fa-clock"></i> 15 min</span>
+              <span class="calories"><i class="fas fa-fire"></i> 520 cal</span>
+            </div>
+            <div class="menu-item-footer">
+              <div class="price-section">
+                <span class="menu-item-price">$15.99</span>
+                <span class="old-price">$18.99</span>
+              </div>
+              <button class="menu-add-btn" onclick="addToCart(101, 'Classic Burger', 15.99)">
+                <i class="fas fa-cart-plus"></i>
+                <span>Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2: Chocolate Pancakes -->
+        <div class="menu-item" data-category="dessert" data-aos="fade-up" data-aos-delay="200">
+          <div class="menu-item-image">
+            <img src="images/pancake1.jpg" alt="Chocolate Pancakes" 
+                 onerror="this.src='https://via.placeholder.com/400x250/667eea/white?text=Chocolate+Pancakes'">
+            <div class="menu-item-overlay">
+              <div class="overlay-actions">
+                <button class="action-btn favorite"><i class="fas fa-heart"></i></button>
+                <button class="action-btn quick-view"><i class="fas fa-eye"></i></button>
+                <button class="action-btn share"><i class="fas fa-share-alt"></i></button>
+              </div>
+            </div>
+            <div class="item-badges">
+              <span class="badge sweet">Sweet</span>
+            </div>
+          </div>
+          <div class="menu-item-content">
+            <div class="item-header">
+              <h3 class="menu-item-name">Chocolate Pancakes</h3>
+              <div class="item-rating">
+                <div class="stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+                <span class="rating-number">4.6</span>
+              </div>
+            </div>
+            <p class="menu-item-desc">Fluffy pancakes with chocolate chips, syrup and fresh berries</p>
+            <div class="item-details">
+              <span class="prep-time"><i class="fas fa-clock"></i> 12 min</span>
+              <span class="calories"><i class="fas fa-fire"></i> 380 cal</span>
+            </div>
+            <div class="menu-item-footer">
+              <div class="price-section">
+                <span class="menu-item-price">$12.99</span>
+              </div>
+              <button class="menu-add-btn" onclick="addToCart(102, 'Chocolate Pancakes', 12.99)">
+                <i class="fas fa-cart-plus"></i>
+                <span>Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3: Creamy Lasagna -->
+        <div class="menu-item" data-category="pasta" data-aos="fade-up" data-aos-delay="300">
+          <div class="menu-item-image">
+            <img src="images/lasangna.png" alt="Creamy Lasagna" 
+                 onerror="this.src='https://via.placeholder.com/400x250/667eea/white?text=Creamy+Lasagna'">
+            <div class="menu-item-overlay">
+              <div class="overlay-actions">
+                <button class="action-btn favorite"><i class="fas fa-heart"></i></button>
+                <button class="action-btn quick-view"><i class="fas fa-eye"></i></button>
+                <button class="action-btn share"><i class="fas fa-share-alt"></i></button>
+              </div>
+            </div>
+            <div class="item-badges">
+              <span class="badge chef-special">Chef's Special</span>
+            </div>
+          </div>
+          <div class="menu-item-content">
+            <div class="item-header">
+              <h3 class="menu-item-name">Creamy Lasagna</h3>
+              <div class="item-rating">
+                <div class="stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <span class="rating-number">4.9</span>
+              </div>
+            </div>
+            <p class="menu-item-desc">Layers of pasta with rich meat sauce, bechamel and melted cheese</p>
+            <div class="item-details">
+              <span class="prep-time"><i class="fas fa-clock"></i> 25 min</span>
+              <span class="calories"><i class="fas fa-fire"></i> 640 cal</span>
+            </div>
+            <div class="menu-item-footer">
+              <div class="price-section">
+                <span class="menu-item-price">$17.99</span>
+              </div>
+              <button class="menu-add-btn" onclick="addToCart(103, 'Creamy Lasagna', 17.99)">
+                <i class="fas fa-cart-plus"></i>
+                <span>Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4: Chicken Ramen -->
+        <div class="menu-item" data-category="pasta" data-aos="fade-up" data-aos-delay="100">
+          <div class="menu-item-image">
+            <img src="images/noodles.jpg" alt="Chicken Ramen" 
+                 onerror="this.src='https://via.placeholder.com/400x250/667eea/white?text=Chicken+Ramen'">
+            <div class="menu-item-overlay">
+              <div class="overlay-actions">
+                <button class="action-btn favorite"><i class="fas fa-heart"></i></button>
+                <button class="action-btn quick-view"><i class="fas fa-eye"></i></button>
+                <button class="action-btn share"><i class="fas fa-share-alt"></i></button>
+              </div>
+            </div>
+            <div class="item-badges">
+              <span class="badge spicy">Spicy</span>
+            </div>
+          </div>
+          <div class="menu-item-content">
+            <div class="item-header">
+              <h3 class="menu-item-name">Chicken Ramen</h3>
+              <div class="item-rating">
+                <div class="stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                </div>
+                <span class="rating-number">4.4</span>
+              </div>
+            </div>
+            <p class="menu-item-desc">Hot and savory ramen with tender chicken and vegetables</p>
+            <div class="item-details">
+              <span class="prep-time"><i class="fas fa-clock"></i> 18 min</span>
+              <span class="calories"><i class="fas fa-fire"></i> 420 cal</span>
+            </div>
+            <div class="menu-item-footer">
+              <div class="price-section">
+                <span class="menu-item-price">$13.99</span>
+              </div>
+              <button class="menu-add-btn" onclick="addToCart(104, 'Chicken Ramen', 13.99)">
+                <i class="fas fa-cart-plus"></i>
+                <span>Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5: Salmon Sushi Roll -->
+        <div class="menu-item" data-category="sushi" data-aos="fade-up" data-aos-delay="200">
+          <div class="menu-item-image">
+            <img src="images/sushi.jpg" alt="Salmon Sushi" 
+                 onerror="this.src='https://via.placeholder.com/400x250/667eea/white?text=Salmon+Sushi'">
+            <div class="menu-item-overlay">
+              <div class="overlay-actions">
+                <button class="action-btn favorite"><i class="fas fa-heart"></i></button>
+                <button class="action-btn quick-view"><i class="fas fa-eye"></i></button>
+                <button class="action-btn share"><i class="fas fa-share-alt"></i></button>
+              </div>
+            </div>
+            <div class="item-badges">
+              <span class="badge fresh">Fresh</span>
+            </div>
+          </div>
+          <div class="menu-item-content">
+            <div class="item-header">
+              <h3 class="menu-item-name">Salmon Sushi Roll</h3>
+              <div class="item-rating">
+                <div class="stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+                <span class="rating-number">4.7</span>
+              </div>
+            </div>
+            <p class="menu-item-desc">Fresh salmon sushi rolls with avocado and cucumber</p>
+            <div class="item-details">
+              <span class="prep-time"><i class="fas fa-clock"></i> 10 min</span>
+              <span class="calories"><i class="fas fa-fire"></i> 280 cal</span>
+            </div>
+            <div class="menu-item-footer">
+              <div class="price-section">
+                <span class="menu-item-price">$19.99</span>
+              </div>
+              <button class="menu-add-btn" onclick="addToCart(105, 'Salmon Sushi Roll', 19.99)">
+                <i class="fas fa-cart-plus"></i>
+                <span>Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 6: BBQ Turkey Sandwich -->
+        <div class="menu-item" data-category="burger" data-aos="fade-up" data-aos-delay="300">
+          <div class="menu-item-image">
+            <img src="images/san.jpg" alt="BBQ Turkey" 
+                 onerror="this.src='https://via.placeholder.com/400x250/667eea/white?text=BBQ+Turkey'">
+            <div class="menu-item-overlay">
+              <div class="overlay-actions">
+                <button class="action-btn favorite"><i class="fas fa-heart"></i></button>
+                <button class="action-btn quick-view"><i class="fas fa-eye"></i></button>
+                <button class="action-btn share"><i class="fas fa-share-alt"></i></button>
+              </div>
+            </div>
+            <div class="item-badges">
+              <span class="badge bbq">BBQ</span>
+            </div>
+          </div>
+          <div class="menu-item-content">
+            <div class="item-header">
+              <h3 class="menu-item-name">BBQ Turkey Sandwich</h3>
+              <div class="item-rating">
+                <div class="stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+                <span class="rating-number">4.5</span>
+              </div>
+            </div>
+            <p class="menu-item-desc">Smoked turkey with BBQ sauce, onion rings and coleslaw</p>
+            <div class="item-details">
+              <span class="prep-time"><i class="fas fa-clock"></i> 16 min</span>
+              <span class="calories"><i class="fas fa-fire"></i> 480 cal</span>
+            </div>
+            <div class="menu-item-footer">
+              <div class="price-section">
+                <span class="menu-item-price">$16.99</span>
+              </div>
+              <button class="menu-add-btn" onclick="addToCart(106, 'BBQ Turkey Sandwich', 16.99)">
+                <i class="fas fa-cart-plus"></i>
+                <span>Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 7: Chocolate Brownie -->
+        <div class="menu-item" data-category="dessert" data-aos="fade-up" data-aos-delay="100">
+          <div class="menu-item-image">
+            <img src="images/brownie.jpg" alt="Chocolate Brownie" 
+                 onerror="this.src='https://via.placeholder.com/400x250/8b5cf6/white?text=Chocolate+Brownie'">
+            <div class="menu-item-overlay">
+              <div class="overlay-actions">
+                <button class="action-btn favorite"><i class="fas fa-heart"></i></button>
+                <button class="action-btn quick-view"><i class="fas fa-eye"></i></button>
+                <button class="action-btn share"><i class="fas fa-share-alt"></i></button>
+              </div>
+            </div>
+            <div class="item-badges">
+              <span class="badge rich">Rich</span>
+              <span class="badge bestseller">Bestseller</span>
+            </div>
+          </div>
+          <div class="menu-item-content">
+            <div class="item-header">
+              <h3 class="menu-item-name">Chocolate Brownie</h3>
+              <div class="item-rating">
+                <div class="stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <span class="rating-number">4.9</span>
+              </div>
+            </div>
+            <p class="menu-item-desc">Fudgy chocolate brownie with walnuts and vanilla ice cream</p>
+            <div class="item-details">
+              <span class="prep-time"><i class="fas fa-clock"></i> 8 min</span>
+              <span class="calories"><i class="fas fa-fire"></i> 450 cal</span>
+            </div>
+            <div class="menu-item-footer">
+              <div class="price-section">
+                <span class="menu-item-price">$8.99</span>
+              </div>
+              <button class="menu-add-btn" onclick="addToCart(107, 'Chocolate Brownie', 8.99)">
+                <i class="fas fa-cart-plus"></i>
+                <span>Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 8: Strawberry Cheesecake -->
+        <div class="menu-item" data-category="dessert" data-aos="fade-up" data-aos-delay="200">
+          <div class="menu-item-image">
+            <img src="images/strawberry.jpg" alt="Strawberry Cheesecake" 
+                 onerror="this.src='https://via.placeholder.com/400x250/f59e0b/white?text=Strawberry+Cheesecake'">
+            <div class="menu-item-overlay">
+              <div class="overlay-actions">
+                <button class="action-btn favorite"><i class="fas fa-heart"></i></button>
+                <button class="action-btn quick-view"><i class="fas fa-eye"></i></button>
+                <button class="action-btn share"><i class="fas fa-share-alt"></i></button>
+              </div>
+            </div>
+            <div class="item-badges">
+              <span class="badge creamy">Creamy</span>
+              <span class="badge fresh">Fresh</span>
+            </div>
+          </div>
+          <div class="menu-item-content">
+            <div class="item-header">
+              <h3 class="menu-item-name">Strawberry Cheesecake</h3>
+              <div class="item-rating">
+                <div class="stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+                <span class="rating-number">4.8</span>
+              </div>
+            </div>
+            <p class="menu-item-desc">Creamy cheesecake with fresh strawberry topping and graham crust</p>
+            <div class="item-details">
+              <span class="prep-time"><i class="fas fa-clock"></i> 5 min</span>
+              <span class="calories"><i class="fas fa-fire"></i> 380 cal</span>
+            </div>
+            <div class="menu-item-footer">
+              <div class="price-section">
+                <span class="menu-item-price">$9.99</span>
+              </div>
+              <button class="menu-add-btn" onclick="addToCart(108, 'Strawberry Cheesecake', 9.99)">
+                <i class="fas fa-cart-plus"></i>
+                <span>Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 9: Vanilla Milkshake -->
+        <div class="menu-item" data-category="shake" data-aos="fade-up" data-aos-delay="300">
+          <div class="menu-item-image">
+            <img src="images/venila.jpg" alt="Vanilla Milkshake" 
+                 onerror="this.src='https://via.placeholder.com/400x250/fbbf24/white?text=Vanilla+Milkshake'">
+            <div class="menu-item-overlay">
+              <div class="overlay-actions">
+                <button class="action-btn favorite"><i class="fas fa-heart"></i></button>
+                <button class="action-btn quick-view"><i class="fas fa-eye"></i></button>
+                <button class="action-btn share"><i class="fas fa-share-alt"></i></button>
+              </div>
+            </div>
+            <div class="item-badges">
+              <span class="badge creamy">Creamy</span>
+              <span class="badge cold">Cold</span>
+            </div>
+          </div>
+          <div class="menu-item-content">
+            <div class="item-header">
+              <h3 class="menu-item-name">Vanilla Milkshake</h3>
+              <div class="item-rating">
+                <div class="stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <span class="rating-number">4.7</span>
+              </div>
+            </div>
+            <p class="menu-item-desc">Rich and creamy vanilla milkshake topped with whipped cream</p>
+            <div class="item-details">
+              <span class="prep-time"><i class="fas fa-clock"></i> 3 min</span>
+              <span class="calories"><i class="fas fa-fire"></i> 320 cal</span>
+            </div>
+            <div class="menu-item-footer">
+              <div class="price-section">
+                <span class="menu-item-price">$6.99</span>
+              </div>
+              <button class="menu-add-btn" onclick="addToCart(109, 'Vanilla Milkshake', 6.99)">
+                <i class="fas fa-cart-plus"></i>
+                <span>Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 10: Strawberry Smoothie -->
+        <div class="menu-item" data-category="shake" data-aos="fade-up" data-aos-delay="100">
+          <div class="menu-item-image">
+            <img src="images/smoothie.jpg" alt="Strawberry Smoothie" 
+                 onerror="this.src='https://via.placeholder.com/400x250/ec4899/white?text=Strawberry+Smoothie'">
+            <div class="menu-item-overlay">
+              <div class="overlay-actions">
+                <button class="action-btn favorite"><i class="fas fa-heart"></i></button>
+                <button class="action-btn quick-view"><i class="fas fa-eye"></i></button>
+                <button class="action-btn share"><i class="fas fa-share-alt"></i></button>
+              </div>
+            </div>
+            <div class="item-badges">
+              <span class="badge healthy">Healthy</span>
+              <span class="badge refreshing">Refreshing</span>
+            </div>
+          </div>
+          <div class="menu-item-content">
+            <div class="item-header">
+              <h3 class="menu-item-name">Strawberry Smoothie</h3>
+              <div class="item-rating">
+                <div class="stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+                <span class="rating-number">4.6</span>
+              </div>
+            </div>
+            <p class="menu-item-desc">Fresh strawberry smoothie with yogurt and honey - healthy & delicious</p>
+            <div class="item-details">
+              <span class="prep-time"><i class="fas fa-clock"></i> 4 min</span>
+              <span class="calories"><i class="fas fa-fire"></i> 180 cal</span>
+            </div>
+            <div class="menu-item-footer">
+              <div class="price-section">
+                <span class="menu-item-price">$5.99</span>
+              </div>
+              <button class="menu-add-btn" onclick="addToCart(110, 'Strawberry Smoothie', 5.99)">
+                <i class="fas fa-cart-plus"></i>
+                <span>Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 11: Chocolate Oreo Shake -->
+        <div class="menu-item" data-category="shake" data-aos="fade-up" data-aos-delay="200">
+          <div class="menu-item-image">
+            <img src="images/oreo.jpg" alt="Chocolate Oreo Shake" 
+                 onerror="this.src='https://via.placeholder.com/400x250/1f2937/white?text=Oreo+Shake'">
+            <div class="menu-item-overlay">
+              <div class="overlay-actions">
+                <button class="action-btn favorite"><i class="fas fa-heart"></i></button>
+                <button class="action-btn quick-view"><i class="fas fa-eye"></i></button>
+                <button class="action-btn share"><i class="fas fa-share-alt"></i></button>
+              </div>
+            </div>
+            <div class="item-badges">
+              <span class="badge indulgent">Indulgent</span>
+              <span class="badge popular">Popular</span>
+            </div>
+          </div>
+          <div class="menu-item-content">
+            <div class="item-header">
+              <h3 class="menu-item-name">Chocolate Oreo Shake</h3>
+              <div class="item-rating">
+                <div class="stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <span class="rating-number">4.9</span>
+              </div>
+            </div>
+            <p class="menu-item-desc">Thick chocolate shake blended with Oreo cookies and topped with cream</p>
+            <div class="item-details">
+              <span class="prep-time"><i class="fas fa-clock"></i> 5 min</span>
+              <span class="calories"><i class="fas fa-fire"></i> 520 cal</span>
+            </div>
+            <div class="menu-item-footer">
+              <div class="price-section">
+                <span class="menu-item-price">$7.99</span>
+              </div>
+              <button class="menu-add-btn" onclick="addToCart(111, 'Chocolate Oreo Shake', 7.99)">
+                <i class="fas fa-cart-plus"></i>
+                <span>Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 12: Mango Lassi -->
+        <div class="menu-item" data-category="shake" data-aos="fade-up" data-aos-delay="300">
+          <div class="menu-item-image">
+            <img src="images/lassie.jpg" alt="Mango Lassi" 
+                 onerror="this.src='https://via.placeholder.com/400x250/f59e0b/white?text=Mango+Lassi'">
+            <div class="menu-item-overlay">
+              <div class="overlay-actions">
+                <button class="action-btn favorite"><i class="fas fa-heart"></i></button>
+                <button class="action-btn quick-view"><i class="fas fa-eye"></i></button>
+                <button class="action-btn share"><i class="fas fa-share-alt"></i></button>
+              </div>
+            </div>
+            <div class="item-badges">
+              <span class="badge traditional">Traditional</span>
+              <span class="badge natural">Natural</span>
+            </div>
+          </div>
+          <div class="menu-item-content">
+            <div class="item-header">
+              <h3 class="menu-item-name">Mango Lassi</h3>
+              <div class="item-rating">
+                <div class="stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+                <span class="rating-number">4.8</span>
+              </div>
+            </div>
+            <p class="menu-item-desc">Traditional Indian mango lassi made with fresh mango and yogurt</p>
+            <div class="item-details">
+              <span class="prep-time"><i class="fas fa-clock"></i> 3 min</span>
+              <span class="calories"><i class="fas fa-fire"></i> 220 cal</span>
+            </div>
+            <div class="menu-item-footer">
+              <div class="price-section">
+                <span class="menu-item-price">$5.49</span>
+              </div>
+              <button class="menu-add-btn" onclick="addToCart(112, 'Mango Lassi', 5.49)">
+                <i class="fas fa-cart-plus"></i>
+                <span>Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 13: Classic Tiramisu -->
+        <div class="menu-item" data-category="dessert" data-aos="fade-up" data-aos-delay="100">
+          <div class="menu-item-image">
+            <img src="images/tiramisu1.jpg" alt="Tiramisu" 
+                 onerror="this.src='https://via.placeholder.com/400x250/8b5cf6/white?text=Tiramisu'">
+            <div class="menu-item-overlay">
+              <div class="overlay-actions">
+                <button class="action-btn favorite"><i class="fas fa-heart"></i></button>
+                <button class="action-btn quick-view"><i class="fas fa-eye"></i></button>
+                <button class="action-btn share"><i class="fas fa-share-alt"></i></button>
+              </div>
+            </div>
+            <div class="item-badges">
+              <span class="badge italian">Italian</span>
+              <span class="badge premium">Premium</span>
+            </div>
+          </div>
+          <div class="menu-item-content">
+            <div class="item-header">
+              <h3 class="menu-item-name">Classic Tiramisu</h3>
+              <div class="item-rating">
+                <div class="stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <span class="rating-number">4.9</span>
+              </div>
+            </div>
+            <p class="menu-item-desc">Authentic Italian tiramisu with espresso, mascarpone and cocoa</p>
+            <div class="item-details">
+              <span class="prep-time"><i class="fas fa-clock"></i> 7 min</span>
+              <span class="calories"><i class="fas fa-fire"></i> 410 cal</span>
+            </div>
+            <div class="menu-item-footer">
+              <div class="price-section">
+                <span class="menu-item-price">$11.99</span>
+              </div>
+              <button class="menu-add-btn" onclick="addToCart(113, 'Classic Tiramisu', 11.99)">
+                <i class="fas fa-cart-plus"></i>
+                <span>Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 14: Banana Split -->
+        <div class="menu-item" data-category="dessert" data-aos="fade-up" data-aos-delay="200">
+          <div class="menu-item-image">
+            <img src="images/banana-split.jpg" alt="Banana Split" 
+                 onerror="this.src='https://via.placeholder.com/400x250/fbbf24/white?text=Banana+Split'">
+            <div class="menu-item-overlay">
+              <div class="overlay-actions">
+                <button class="action-btn favorite"><i class="fas fa-heart"></i></button>
+                <button class="action-btn quick-view"><i class="fas fa-eye"></i></button>
+                <button class="action-btn share"><i class="fas fa-share-alt"></i></button>
+              </div>
+            </div>
+            <div class="item-badges">
+              <span class="badge fun">Fun</span>
+              <span class="badge shareable">Shareable</span>
+            </div>
+          </div>
+          <div class="menu-item-content">
+            <div class="item-header">
+              <h3 class="menu-item-name">Banana Split</h3>
+              <div class="item-rating">
+                <div class="stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+                <span class="rating-number">4.6</span>
+              </div>
+            </div>
+            <p class="menu-item-desc">Classic banana split with three scoops of ice cream and toppings</p>
+            <div class="item-details">
+              <span class="prep-time"><i class="fas fa-clock"></i> 6 min</span>
+              <span class="calories"><i class="fas fa-fire"></i> 680 cal</span>
+            </div>
+            <div class="menu-item-footer">
+              <div class="price-section">
+                <span class="menu-item-price">$13.99</span>
+              </div>
+              <button class="menu-add-btn" onclick="addToCart(114, 'Banana Split', 13.99)">
+                <i class="fas fa-cart-plus"></i>
+                <span>Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="section-4" id="signup">
+    <div class="container">
+      <div class="newsletter-content" data-aos="fade-up">
+        <div class="newsletter-text">
+          <h2 class="newsletter-title">Stay Updated!</h2>
+          <p class="newsletter-desc">Get the latest updates on new dishes, special offers, and exclusive deals.</p>
+        </div>
+        <form class="newsletter-form" id="signup-form">
+          <div class="input-wrapper">
+            <input type="email" placeholder="Enter your email..." required id="email-input">
+            <button type="submit">
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </div>
+          <div class="form-message" id="form-message"></div>
+        </form>
+      </div>
+    </div>
+    <div class="footer">
+      <p>&copy; 2025 Foodie. All rights reserved.</p>
+    </div>
+  </section>
+
+  <!-- Cart Modal -->
+  <div class="cart-modal" id="cart-modal">
+    <div class="cart-content">
+      <div class="cart-header">
+        <h3><i class="fas fa-shopping-cart"></i> Your Cart</h3>
+        <button class="cart-close" id="cart-close">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="cart-body" id="cart-items">
+        <div class="empty-cart">
+          <i class="fas fa-shopping-cart"></i>
+          <p>Your cart is empty</p>
+          <small>Add some delicious items!</small>
+        </div>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          Total: <span id="cart-total">$0.00</span>
+        </div>
+        <button class="checkout-btn" id="checkout-btn">
+          <i class="fas fa-credit-card"></i>
+          Checkout
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Success Notification -->
+  <div class="success-notification" id="success-notification">
+    <div class="notification-content">
+      <i class="fas fa-check-circle"></i>
+      <span id="notification-text">Item added to cart!</span>
+    </div>
+  </div>
+
+  <!-- Success Modal -->
+  <div class="success-modal" id="success-modal">
+    <div class="success-content">
+      <div class="success-icon">
+        <i class="fas fa-check-circle"></i>
+      </div>
+      <h3>Order Placed!</h3>
+      <p>Your delicious meal is on the way!</p>
+      <div class="delivery-info">
+        <i class="fas fa-clock"></i>
+        Estimated delivery: 25-35 minutes
+      </div>
+      <button class="success-btn" id="success-ok">Continue</button>
+    </div>
+  </div>
+
+  <!-- Floating Cart Button -->
+  <div class="floating-cart" id="floating-cart">
+    <i class="fas fa-shopping-cart"></i>
+    <span class="cart-count" id="floating-count">0</span>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
